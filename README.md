@@ -94,6 +94,9 @@ Make sure Ollama is running, then execute:
 ```bash
 python RAG.py
 ```
+## Project Demo
+
+![RAG Chatbot Demo](screenshots/demo.png)
 
 ## 💬 Usage
 
